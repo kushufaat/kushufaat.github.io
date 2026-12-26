@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>كشوفات - تحميل النسخة التجريبية</title>
+<meta name="description" content="جرّب برنامج كشوفات لإدارة العيادات مجاناً لحد 30 مريض. حمّل النسخة التجريبية وشوف خطوات التسطيب.">
+<meta property="og:title" content="كشوفات - برنامج إدارة العيادات">
+<meta property="og:description" content="جرّب برنامج كشوفات لإدارة العيادات مجاناً لحد 30 مريض. حمّل النسخة التجريبية وشوف خطوات التسطيب.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kushufaat.netlify.app/">
+<meta property="og:image" content="https://kushufaat.netlify.app/cover.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;700;800&family=Cairo:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F4EFE3,#0d1f1b);--ink:light-dark(#0c2b25,#efeadd);--card:light-dark(#fffdf7,#15302a);--line:light-dark(#d9d0bb,#2b4b43);--deep:light-dark(#0B4A3F,#08352d);--teal:#16B394;--red:light-dark(#a92a20,#ff9d91)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 Cairo,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo Bhaijaan 2",Cairo,sans-serif;line-height:1.25;margin:0;text-wrap:balance}
+h2{font-size:30px}h3{font-size:20px}p{margin:0}
+.in{max-width:1080px;margin:auto;padding-inline:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:8px 28px;border-radius:14px;font:700 18px Cairo,Tahoma,sans-serif;text-decoration:none;cursor:pointer;border:2px solid transparent}
+.main{background:var(--teal);color:#04241d}.main:hover{background:#2cc9a9}
+.ghost{background:transparent;color:#F4EFE3;border-color:#F4EFE3}.ghost:hover{background:#ffffff1f}
+:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--deep);color:#F4EFE3;padding:22px 0 44px}
+.brand{font:800 24px "Baloo Bhaijaan 2",Cairo,sans-serif;display:flex;gap:10px;align-items:baseline}.brand span{font-size:17px;font-weight:600;opacity:.85}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px;align-items:center;padding-top:30px}
+.hero h1{font-size:clamp(34px,6vw,50px)}
+.hero .lead{font-size:18px;margin:12px 0 22px;max-width:34em}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.pc{margin-top:16px;font-size:15px}
+#msg{min-height:26px;font-weight:700;color:#8ff0db}
+.file{background:#fffdf7;color:#0c2b25;border-radius:20px 0 20px 20px;padding:20px;position:relative;margin-top:26px}
+.file::before{content:"";position:absolute;top:-20px;right:0;width:42%;height:21px;background:#fffdf7;border-radius:12px 12px 0 0}
+.file .who{font:700 21px "Baloo Bhaijaan 2",Cairo,sans-serif}
+.tag{display:inline-block;background:#fbdeda;color:#8c1d14;border-radius:8px;padding:2px 12px;font-weight:700;font-size:14px;margin:6px 0 12px}
+.rx{border-top:1px solid #d9d0bb;padding:12px 0}
+.warn{background:#fbdeda;color:#7a170f;border-radius:12px;padding:10px 14px;font-weight:600;font-size:15px}
+.alt{background:#c9f2e8;color:#06382e;border-radius:12px;padding:10px 14px;font-weight:700;margin-top:8px}
+.note{font-size:13px;opacity:.8;margin-top:10px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);gap:22px;padding-top:18px}.acts .btn{width:100%}}
+</style>
+<header><div class="in">
+  <div class="brand">كشوفات <span dir="ltr">kushufaat</span></div>
+  <div class="hero">
+    <div>
+      <h1>جرّب كشوفات في عيادتك مجاناً</h1>
+      <p class="lead">برنامج إدارة العيادات: ملفات المرضى والمواعيد والروشتات والحسابات في مكان واحد. التجربة لحد 30 مريض.</p>
+      <div class="acts">
+        <a class="btn main" href="https://drive.google.com/file/d/1gB_yQf8SURwCrzhgM1dPCAH7Kpx-koIm/view?usp=drivesdk" target="_blank" rel="noopener">حمّل النسخة التجريبية</a>
+        <button class="btn ghost" id="copy" type="button">انسخ لينك التحميل</button>
+      </div>
+      <p id="msg" role="status"></p>
+      <p class="pc">البرنامج بيشتغل على كمبيوتر ويندوز. لو فاتح من الموبايل، انسخ اللينك وابعته لنفسك وافتحه من الكمبيوتر. الملف محفوظ على Google Drive.</p>
+    </div>
+    <div>
+      <div class="file">
+        <div class="who">ملف المريض</div>
+        <span class="tag">مرض كلى Kidney disease</span>
+        <div class="rx">الروشتة: <b dir="ltr">Brufen</b></div>
+        <div class="warn">تنبيه: المسكنات (NSAIDs) مش مناسبة لمريض الكلى</div>
+        <div class="alt">البديل: <span dir="ltr">Paracetamol</span></div>
+        <p class="note">رسم توضيحي. التنبيهات للمساعدة ومش بديل عن قرار الطبيب.</p>
+      </div>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.steps{padding:52px 0}.steps ol{list-style:none;counter-reset:s;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.steps li{counter-increment:s;border-top:4px solid var(--teal);padding-top:12px}
+.steps li::before{content:counter(s);font:800 38px/1 "Baloo Bhaijaan 2",Cairo,sans-serif}
+@media(max-width:760px){.steps ol{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style>
+<section class="steps"><div class="in">
+  <h2>التسطيب في 4 خطوات</h2>
+  <ol>
+    <li><h3>حمّل الملف</h3><p>من الكمبيوتر، اضغط زرار التحميل، وبعدها علامة التنزيل في صفحة Google Drive.</p></li>
+    <li><h3>فك الضغط</h3><p>كليك يمين على الملف واختار <span dir="ltr">Extract All</span>.</p></li>
+    <li><h3>شغّل التسطيب</h3><p>افتح الفولدر وشغّل ملف <span dir="ltr">Setup</span>. الخطوات بالتفصيل في ملف «طريقة التسطيب».</p></li>
+    <li><h3>سجّل عيادتك</h3><p>اكتب اسم العيادة واعمل حساب المدير، وابدأ أول مريض.</p></li>
+  </ol>
+</div></section>
+
+<style>
+.trial{background:var(--card);border-block:1px solid var(--line);padding:52px 0}
+.trial .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px}
+.big{font:800 clamp(80px,16vw,140px)/1 "Baloo Bhaijaan 2",Cairo,sans-serif}
+.trial dl{margin:0}.trial dt{font:700 20px "Baloo Bhaijaan 2",Cairo,sans-serif}.trial dd{margin:0 0 18px}
+@media(max-width:760px){.trial .in{grid-template-columns:minmax(0,1fr);gap:20px}}
+footer{padding:36px 0 48px}footer a{color:inherit;font-weight:700}
+</style>
+<section class="trial"><div class="in">
+  <div><div class="big">30</div><h2>مريض مجاناً</h2></div>
+  <dl>
+    <dt>إيه اللي مفتوح في التجربة؟</dt><dd>كل مميزات باقة سمارت، ومنها المساعد الطبي للتاريخ المرضي وتنبيهات الأدوية.</dd>
+    <dt>وبعد الـ30 مريض؟</dt><dd>محتاج تفعيل عشان تضيف مرضى جداد.</dd>
+    <dt>واللي سجلته؟</dt><dd>بيفضل محفوظ زي ما هو، وتكمّل عليه بعد التفعيل.</dd>
+  </dl>
+</div></section>
+<footer><div class="in"><h3>وقفت معاك خطوة؟</h3><p>ابعتلنا رسالة على صفحة كشوفات: <a href="https://www.facebook.com/kushufaat" target="_blank" rel="noopener" dir="ltr">facebook.com/kushufaat</a></p></div></footer>
+<script>
+{
+  const link=document.querySelector('.main').href,msg=document.getElementById('msg');
+  document.getElementById('copy').addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(link);msg.textContent='اللينك اتنسخ. ابعته لنفسك وافتحه من الكمبيوتر.'}
+    catch{msg.textContent='النسخ ما اشتغلش. اضغط مطوّل على زرار التحميل وانسخ اللينك.'}
+  });
+}
+</script>
+</body>
+</html>
